@@ -1,13 +1,13 @@
 cask "verso" do
-  version "0.1.11"
+  version "0.1.12"
 
   on_arm do
-    sha256 "75279e211abd7fcecbce0f5e6bb8f0eaff2869dea00c8274a5b100101c8ca009"
-    url "https://github.com/lbngoc/verso-translate/releases/download/v0.1.11/Verso_0.1.11_aarch64.dmg"
+    sha256 "b20b6d705144d81cfc82db327a688d52621f66442e6b182c5be471bd4b18ab7e"
+    url "https://github.com/lbngoc/verso-translate/releases/download/v0.1.12/Verso_0.1.12_aarch64.dmg"
   end
   on_intel do
-    sha256 "635e01b8f48046a07ce01896f99ce5f54e215f2fe9381a12642a2de9e743119f"
-    url "https://github.com/lbngoc/verso-translate/releases/download/v0.1.11/Verso_0.1.11_x64.dmg"
+    sha256 "a8b184ad2723847759d641a0c038b9b6cd9f97f65cabfd19421d71cfa8cf732a"
+    url "https://github.com/lbngoc/verso-translate/releases/download/v0.1.12/Verso_0.1.12_x64.dmg"
   end
 
   name "Verso"
